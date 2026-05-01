@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Design Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            color: #333;
+        }
+        .card {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Graphic Design</h1>
+    <p>I make logos and designs!</p>
+
+    <div class="card">
+        <h2>Logo Design</h2>
+        <p>I create simple logos for €10</p>
+    </div>
+
+    <div class="card">
+        <h2>Posters</h2>
+        <p>Cool posters for school or events</p>
+    </div>
+
+    <div class="card">
+        <h2>Contact Me</h2>
+        <p>Email: yourname@email.com</p>
+    </div>
+
+</body>
+</html>
+
